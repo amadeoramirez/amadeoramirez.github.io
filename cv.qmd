@@ -31,7 +31,7 @@ organization, market design.
 **Does the Crowd Add to the Forecast? Probability Forecasts in Kalshi Weather Markets**
 2026–present\
 *M.S. capstone and working paper* ·
-[November 2026 working paper (PDF)](files/Ramirez_Kalshi_Weather_Forecasts_2026-11-23.pdf)
+[December 2026 working paper revision (PDF)](files/Ramirez_Kalshi_Weather_Forecasts_2026-12-06.pdf)
 
 - Built and validated a matched dataset of market quotes, public forecast vintages,
   and settlement outcomes for 1,435 event-days across four cities.

@@ -6,7 +6,7 @@ title: "Research & Projects"
 
 ### Does the Crowd Add to the Forecast? Probability Forecasts in Kalshi Weather Markets {.project}
 
-[Working paper, November 23, 2026 (PDF)](files/Ramirez_Kalshi_Weather_Forecasts_2026-11-23.pdf)
+[Working paper, December 6, 2026 revision (PDF)](files/Ramirez_Kalshi_Weather_Forecasts_2026-12-06.pdf)
 
 I started with a question about Federal Reserve forward guidance: could a market
 price tell households or firms something useful alongside what the Fed had
